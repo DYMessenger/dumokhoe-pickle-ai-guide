@@ -358,6 +358,7 @@
     .pill{background:#fff;color:#000;border:1px solid #000}
     .closing{background:#fff !important;border:2px solid #000;padding:.6rem .7rem}
     .closing .big,.closing .three div{color:#000}
+    .closing p{color:#000 !important}
     .closing .three div{background:#fff;border:1px solid #999;padding:.3rem .5rem;font-size:.8rem}
     .card{padding:.55rem .65rem;margin-bottom:.45rem}
     .card > h3{font-size:.95rem;break-after:avoid;page-break-after:avoid}
@@ -369,8 +370,8 @@
     .steps{gap:.3rem}
     .steps > li{padding:.35rem .5rem .35rem 9mm}
     .steps > li::before{width:1.15rem;height:1.15rem;font-size:.66rem;left:.3rem;top:.42rem}
-    .oath > li{padding:.4rem .5rem .4rem 8mm}
-    .oath > li::before{width:1.3rem;height:1.3rem;font-size:.7rem;left:.4rem}
+    .oath > li{padding:.4rem .5rem .4rem 9.5mm}
+    .oath > li::before{width:1.25rem;height:1.25rem;font-size:.7rem;left:.35rem;top:.5rem}
     .oath > li b{font-size:.85rem}
     .tt-list li{padding:.25rem .5rem;font-size:.78rem}
     .tt-list .n{width:1.5rem;height:1.5rem;font-size:.68rem}
@@ -391,6 +392,8 @@
     .say,.tip,.warn{font-size:.76rem;padding:.35rem .5rem;margin-top:.35rem}
     .faq{gap:.3rem}
     .faq summary{font-size:.8rem}
+    .faq details > summary{display:list-item;list-style:none}
+    .faq details:not([open]) > p{display:block !important}
     .faq p{font-size:.76rem}
     a{color:#000;text-decoration:none}
     table{font-size:8pt;break-inside:avoid}
